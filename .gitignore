@@ -1,0 +1,15 @@
+# Unity specific
+Library/
+Temp/
+Logs/
+UserSettings/
+
+# Visual Studio specific
+.vs/
+*.csproj
+*.sln
+
+# OS specific
+.DS_Store
+Thumbs.db
+
